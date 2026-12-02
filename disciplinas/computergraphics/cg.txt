@@ -11,6 +11,7 @@ CG é uma área da computação dedicada a *criação*, *armazenamento* e *manip
 
 image::images/img0.png[height=280, width=280, align="center"]
 
+////
 
 Lecture 1
 ---------
@@ -1082,5 +1083,4 @@ include::codes/zbuffer.c[]
 
 
 
-////
 ////
